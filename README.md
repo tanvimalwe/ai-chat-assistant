@@ -30,7 +30,7 @@ The application allows users to interact with an AI assistant through a clean ch
 
 ## Project Structure
 
-```text
+```
 ai-chat-assistant/
 ├── backend/
 │   ├── main.py
@@ -100,7 +100,7 @@ http://localhost:5173
 
 ## Architecture
 
-```text
+```
 React + TypeScript
        |
        | POST /chat
