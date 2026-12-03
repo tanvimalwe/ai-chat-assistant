@@ -4,6 +4,10 @@ A full-stack AI-powered chat application built using React, TypeScript, Python, 
 
 The application allows users to interact with an AI assistant through a clean chat interface, with conversation history maintained during the session.
 
+## Application Preview
+
+![AI Chat Assistant Screenshot](images/screenshot.png)
+
 ## Features
 
 - Interactive chat interface
