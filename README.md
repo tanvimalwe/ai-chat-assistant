@@ -120,7 +120,17 @@ AI-generated response
        v
 React UI
 ```
+## Technical Highlights
 
+- Built a REST API using FastAPI and Pydantic.
+- Integrated the OpenAI API using the Python SDK.
+- Implemented conversation history by maintaining user and assistant messages in React state.
+- Passed conversation context from the frontend to the backend with each API request.
+- Implemented asynchronous API calls and loading states.
+- Added error handling for API failures and HTTP errors.
+- Configured CORS to enable communication between the React frontend and FastAPI backend.
+- Used environment variables to securely manage API credentials.
+  
 ## Future Improvements
 
 - Persistent conversation storage
